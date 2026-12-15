@@ -1,0 +1,16 @@
+{
+  "name": "NgasihTag — Watermark Foto",
+  "short_name": "NgasihTag",
+  "description": "Tambahkan tanggal, lokasi, keterangan, dan watermark ke foto.",
+  "lang": "id-ID",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#edf1ed",
+  "theme_color": "#0b3d2e",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/favicon-32x32.png", "sizes": "32x32", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/logo-ngasihtag.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
